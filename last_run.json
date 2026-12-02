@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T11:17:56Z",
+  "generated_at": "2026-12-02T09:08:00Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-01T11:17:55Z",
+      "time": "2026-12-02T09:07:59Z",
       "overall_status": "none",
       "components": [
         {
@@ -137,19 +137,19 @@
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 15,
+      "consecutive_recoveries": 16,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-01T11:17:56Z",
+      "time": "2026-12-02T09:07:59Z",
       "overall_status": "none",
       "components": [
         {
           "name": "claude.ai",
           "status": "operational",
-          "updated_at": "2026-11-30T20:45:25.116Z"
+          "updated_at": "2026-12-02T05:10:19.245Z"
         },
         {
           "name": "Claude Platform on AWS",
@@ -159,7 +159,7 @@
         {
           "name": "Claude Console (platform.claude.com)",
           "status": "operational",
-          "updated_at": "2026-11-13T11:05:23.576Z"
+          "updated_at": "2026-12-02T05:10:19.271Z"
         },
         {
           "name": "Claude in Microsoft Foundry",
@@ -200,70 +200,60 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-01T11:14:48.269Z",
+      "updated_at": "2026-12-02T09:04:54.376Z",
       "source_url": "https://status.claude.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 2,
+      "consecutive_recoveries": 3,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Gemini",
-      "time": "2026-12-01T11:17:56Z",
+      "time": "2026-12-02T09:07:59Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-01T11:17:56Z",
+      "updated_at": "2026-12-02T09:07:59Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1836,
+      "consecutive_recoveries": 1837,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-01T11:17:56Z",
-      "overall_status": "degraded_performance",
+      "time": "2026-12-02T09:08:00Z",
+      "overall_status": "operational",
       "components": [
         {
           "name": "xAI System",
-          "status": "warn"
+          "status": "ok"
         }
       ],
-      "active_incidents": [
-        {
-          "id": "ps_5cb862f6c27e93ae",
-          "name": "[Origin] Origin Webhooks and PR Page Impacted",
-          "status": "warn",
-          "severity": "warn",
-          "link": "https://status.x.ai/origin/ps_5cb862f6c27e93ae",
-          "updated_at": "2026-11-30T15:12:35Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: disruption</p><hr /><h4>Updates:</h4><div><p><strong>Mon, 30 Nov 2026 15:38:24 GMT</"
-        }
-      ],
-      "raw_score": 70,
-      "confidence": 0.9,
-      "updated_at": "2026-12-01T11:17:56.315890Z",
+      "active_incidents": [],
+      "raw_score": 100,
+      "confidence": 0.85,
+      "updated_at": "2026-12-02T09:08:00.023834Z",
       "source_url": "https://status.x.ai/",
-      "level": "warn",
+      "level": "ok",
       "error": null,
       "first_anomaly_at": "2026-11-30T22:51:51Z",
-      "consecutive_anomalies": 2,
-      "consecutive_recoveries": 0,
-      "anomaly_seconds": 44765,
-      "latest_incident_link": "https://status.x.ai/origin/ps_5cb862f6c27e93ae"
+      "consecutive_anomalies": 0,
+      "consecutive_recoveries": 1,
+      "anomaly_seconds": null,
+      "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-01T11:17:56Z",
+      "time": "2026-12-02T09:08:00Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -308,24 +298,11 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1836,
+      "consecutive_anomalies": 1837,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 14288273,
+      "anomaly_seconds": 14366877,
       "latest_incident_link": null
     }
   ],
-  "alerts": [
-    {
-      "type": "recover",
-      "service": "Claude",
-      "level": "ok",
-      "message": "Claude recovered"
-    },
-    {
-      "type": "alert",
-      "service": "Grok",
-      "level": "warn",
-      "message": "Grok is in WARN state (sampled 2026-12-01T11:17:56Z)"
-    }
-  ]
+  "alerts": []
 }
