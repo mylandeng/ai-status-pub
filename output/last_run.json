@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T23:12:43Z",
+  "generated_at": "2026-12-05T04:24:14Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-04T23:12:42Z",
+      "time": "2026-12-05T04:24:12Z",
       "overall_status": "minor",
       "components": [
         {
@@ -132,11 +132,11 @@
         {
           "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
           "name": "Elevated error rates in the Agents API",
-          "status": "investigating",
+          "status": "monitoring",
           "impact": "minor",
           "shortlink": null,
           "started_at": "2026-12-04T22:46:18Z",
-          "updated_at": "2026-12-04T22:46:18Z",
+          "updated_at": "2026-12-05T00:29:23Z",
           "url": null
         },
         {
@@ -152,19 +152,19 @@
       ],
       "raw_score": 70,
       "confidence": 0.98,
-      "updated_at": "2026-12-04T22:46:18Z",
+      "updated_at": "2026-12-05T00:29:23Z",
       "source_url": "https://status.openai.com",
       "level": "warn",
       "error": null,
       "first_anomaly_at": "2026-12-04T23:12:42Z",
-      "consecutive_anomalies": 1,
+      "consecutive_anomalies": 2,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 0,
+      "anomaly_seconds": 18690,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-04T23:12:42Z",
+      "time": "2026-12-05T04:24:13Z",
       "overall_status": "none",
       "components": [
         {
@@ -221,115 +221,60 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-04T22:34:58.133Z",
+      "updated_at": "2026-12-05T01:24:16.955Z",
       "source_url": "https://status.claude.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 7,
+      "consecutive_recoveries": 8,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Gemini",
-      "time": "2026-12-04T23:12:42Z",
+      "time": "2026-12-05T04:24:13Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-04T23:12:42Z",
+      "updated_at": "2026-12-05T04:24:13Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1841,
+      "consecutive_recoveries": 1842,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-04T23:12:43Z",
-      "overall_status": "major_outage",
+      "time": "2026-12-05T04:24:14Z",
+      "overall_status": "operational",
       "components": [
         {
           "name": "xAI System",
-          "status": "critical"
+          "status": "ok"
         }
       ],
-      "active_incidents": [
-        {
-          "id": "ps_28040341f6ffcd7c",
-          "name": "[Grok API: Chat] API model outage",
-          "status": "critical",
-          "severity": "critical",
-          "link": "https://status.x.ai/api-chat/ps_28040341f6ffcd7c",
-          "updated_at": "2026-12-04T21:52:22Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: outage</p><hr /><h4>Updates:</h4><div><p><strong>Fri, 04 Dec 2026 22:57:58 GMT</stro"
-        },
-        {
-          "id": "ps_28040341f6ffcd7c",
-          "name": "[Grok API: Chat (Global, api.x.ai)] API model outage",
-          "status": "critical",
-          "severity": "critical",
-          "link": "https://status.x.ai/api-global/ps_28040341f6ffcd7c",
-          "updated_at": "2026-12-04T21:52:22Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: outage</p><hr /><h4>Updates:</h4><div><p><strong>Fri, 04 Dec 2026 22:57:58 GMT</stro"
-        },
-        {
-          "id": "ps_28040341f6ffcd7c",
-          "name": "[Grok API: Imagine] API model outage",
-          "status": "critical",
-          "severity": "critical",
-          "link": "https://status.x.ai/api-imagine/ps_28040341f6ffcd7c",
-          "updated_at": "2026-12-04T21:52:22Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: outage</p><hr /><h4>Updates:</h4><div><p><strong>Fri, 04 Dec 2026 22:57:58 GMT</stro"
-        },
-        {
-          "id": "ps_28040341f6ffcd7c",
-          "name": "[Grok API: Chat (US, us.api.x.ai)] API model outage",
-          "status": "critical",
-          "severity": "critical",
-          "link": "https://status.x.ai/api-us/ps_28040341f6ffcd7c",
-          "updated_at": "2026-12-04T21:52:22Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: outage</p><hr /><h4>Updates:</h4><div><p><strong>Fri, 04 Dec 2026 22:57:58 GMT</stro"
-        },
-        {
-          "id": "ps_28040341f6ffcd7c",
-          "name": "[Grok Bot] API model outage",
-          "status": "critical",
-          "severity": "critical",
-          "link": "https://status.x.ai/grok-bot/ps_28040341f6ffcd7c",
-          "updated_at": "2026-12-04T21:52:22Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: outage</p><hr /><h4>Updates:</h4><div><p><strong>Fri, 04 Dec 2026 22:57:58 GMT</stro"
-        },
-        {
-          "id": "ps_28040341f6ffcd7c",
-          "name": "[Grok: grok.com] API model outage",
-          "status": "critical",
-          "severity": "critical",
-          "link": "https://status.x.ai/grok-com/ps_28040341f6ffcd7c",
-          "updated_at": "2026-12-04T21:52:22Z",
-          "raw_status": "<h3>Status: ACTIVE</h3><p>Severity: outage</p><hr /><h4>Updates:</h4><div><p><strong>Fri, 04 Dec 2026 22:57:58 GMT</stro"
-        }
-      ],
-      "raw_score": 20,
-      "confidence": 0.9,
-      "updated_at": "2026-12-04T23:12:43.017972Z",
+      "active_incidents": [],
+      "raw_score": 100,
+      "confidence": 0.85,
+      "updated_at": "2026-12-05T04:24:14.007697Z",
       "source_url": "https://status.x.ai/",
-      "level": "critical",
+      "level": "ok",
       "error": null,
-      "first_anomaly_at": "2026-12-04T23:12:43Z",
-      "consecutive_anomalies": 1,
-      "consecutive_recoveries": 0,
-      "anomaly_seconds": 0,
-      "latest_incident_link": "https://status.x.ai/api-chat/ps_28040341f6ffcd7c"
+      "first_anomaly_at": null,
+      "consecutive_anomalies": 0,
+      "consecutive_recoveries": 1,
+      "anomaly_seconds": null,
+      "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-04T23:12:43Z",
+      "time": "2026-12-05T04:24:14Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -374,11 +319,18 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1841,
+      "consecutive_anomalies": 1842,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 14590360,
+      "anomaly_seconds": 14609051,
       "latest_incident_link": null
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "type": "alert",
+      "service": "OpenAI",
+      "level": "warn",
+      "message": "OpenAI is in WARN state (sampled 2026-12-05T04:24:12Z)"
+    }
+  ]
 }
