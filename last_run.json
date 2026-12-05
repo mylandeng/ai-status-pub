@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T13:35:57Z",
+  "generated_at": "2026-12-05T21:28:51Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-05T13:35:56Z",
-      "overall_status": "minor",
+      "time": "2026-12-05T21:28:51Z",
+      "overall_status": "none",
       "components": [
         {
           "name": "Chat Completions",
@@ -19,7 +19,7 @@
         },
         {
           "name": "Agents",
-          "status": "degraded_performance",
+          "status": "operational",
           "updated_at": "2026-10-16T20:01:40Z"
         },
         {
@@ -130,16 +130,6 @@
       ],
       "active_incidents": [
         {
-          "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-          "name": "Elevated error rates in the Agents API",
-          "status": "monitoring",
-          "impact": "minor",
-          "shortlink": null,
-          "started_at": "2026-12-04T22:46:18Z",
-          "updated_at": "2026-12-05T00:29:23Z",
-          "url": null
-        },
-        {
           "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
           "name": "Intermittent errors starting and resuming Codex Cloud tasks",
           "status": "monitoring",
@@ -150,21 +140,21 @@
           "url": null
         }
       ],
-      "raw_score": 70,
+      "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-05T00:29:23Z",
+      "updated_at": "2026-12-04T19:40:22Z",
       "source_url": "https://status.openai.com",
-      "level": "warn",
+      "level": "ok",
       "error": null,
       "first_anomaly_at": "2026-12-04T23:12:42Z",
-      "consecutive_anomalies": 3,
-      "consecutive_recoveries": 0,
-      "anomaly_seconds": 51794,
+      "consecutive_anomalies": 0,
+      "consecutive_recoveries": 1,
+      "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-05T13:35:56Z",
+      "time": "2026-12-05T21:28:51Z",
       "overall_status": "none",
       "components": [
         {
@@ -221,37 +211,37 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-05T11:19:33.005Z",
+      "updated_at": "2026-12-05T21:04:52.529Z",
       "source_url": "https://status.claude.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 9,
+      "consecutive_recoveries": 10,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Gemini",
-      "time": "2026-12-05T13:35:56Z",
+      "time": "2026-12-05T21:28:51Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-05T13:35:56Z",
+      "updated_at": "2026-12-05T21:28:51Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1843,
+      "consecutive_recoveries": 1844,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-05T13:35:57Z",
+      "time": "2026-12-05T21:28:51Z",
       "overall_status": "operational",
       "components": [
         {
@@ -262,19 +252,19 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.85,
-      "updated_at": "2026-12-05T13:35:57.173853Z",
+      "updated_at": "2026-12-05T21:28:51.557822Z",
       "source_url": "https://status.x.ai/",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 2,
+      "consecutive_recoveries": 3,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-05T13:35:57Z",
+      "time": "2026-12-05T21:28:51Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -319,9 +309,9 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1843,
+      "consecutive_anomalies": 1844,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 14642154,
+      "anomaly_seconds": 14670528,
       "latest_incident_link": null
     }
   ],
