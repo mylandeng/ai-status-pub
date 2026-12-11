@@ -1,155 +1,150 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T07:57:06Z",
+  "generated_at": "2026-12-11T01:12:45Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-10T07:57:05Z",
+      "time": "2026-12-11T01:12:44Z",
       "overall_status": "none",
       "components": [
         {
           "name": "Chat Completions",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Responses",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Agents",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Decisions",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Fine-tuning",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Embeddings",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Images",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Batch",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Audio",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Moderations",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:03Z"
         },
         {
           "name": "Realtime",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Files",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Login",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Live",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Conversations",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "ChatGPT Work",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Codex in ChatGPT Desktop",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Compliance API",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Search",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "File uploads",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Voice mode",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
-        },
-        {
-          "name": "GPTs",
-          "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Image Generation",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         },
         {
           "name": "Deep Research",
           "status": "operational",
-          "updated_at": "2026-10-16T20:01:40Z"
+          "updated_at": "2026-12-10T17:49:04Z"
         }
       ],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-10-16T20:01:40Z",
+      "updated_at": "2026-12-10T17:49:04Z",
       "source_url": "https://status.openai.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 6,
+      "consecutive_recoveries": 7,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-10T07:57:05Z",
-      "overall_status": "none",
+      "time": "2026-12-11T01:12:44Z",
+      "overall_status": "minor",
       "components": [
         {
           "name": "claude.ai",
-          "status": "operational",
-          "updated_at": "2026-12-09T02:12:08.673Z"
+          "status": "partial_outage",
+          "updated_at": "2026-12-11T00:49:32.336Z"
         },
         {
           "name": "Claude Platform on AWS",
@@ -168,8 +163,8 @@
         },
         {
           "name": "Claude API (api.anthropic.com)",
-          "status": "operational",
-          "updated_at": "2026-12-07T08:21:35.417Z"
+          "status": "partial_outage",
+          "updated_at": "2026-12-11T00:49:32.360Z"
         },
         {
           "name": "Claude Models on Google Cloud (Anthropic managed)",
@@ -178,13 +173,13 @@
         },
         {
           "name": "Claude Code",
-          "status": "operational",
-          "updated_at": "2026-12-07T08:21:35.447Z"
+          "status": "partial_outage",
+          "updated_at": "2026-12-11T00:49:32.382Z"
         },
         {
           "name": "Claude Cowork",
-          "status": "operational",
-          "updated_at": "2026-12-07T08:21:35.475Z"
+          "status": "partial_outage",
+          "updated_at": "2026-12-11T00:49:32.403Z"
         },
         {
           "name": "Claude for Government",
@@ -197,40 +192,51 @@
           "updated_at": "2026-11-09T18:33:14.270Z"
         }
       ],
-      "active_incidents": [],
-      "raw_score": 100,
+      "active_incidents": [
+        {
+          "id": "ny2cxjf1b0hr",
+          "name": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+          "status": "monitoring",
+          "impact": "major",
+          "shortlink": "https://stspg.io/pdz23zjf7lbg",
+          "started_at": "2026-12-11T00:49:32.191Z",
+          "updated_at": "2026-12-11T00:52:35.315Z",
+          "url": "https://stspg.io/pdz23zjf7lbg"
+        }
+      ],
+      "raw_score": 20,
       "confidence": 0.98,
-      "updated_at": "2026-12-10T05:49:35.585Z",
+      "updated_at": "2026-12-11T01:04:59.638Z",
       "source_url": "https://status.claude.com",
-      "level": "ok",
+      "level": "critical",
       "error": null,
-      "first_anomaly_at": null,
-      "consecutive_anomalies": 0,
-      "consecutive_recoveries": 21,
-      "anomaly_seconds": null,
-      "latest_incident_link": null
+      "first_anomaly_at": "2026-12-11T01:12:44Z",
+      "consecutive_anomalies": 1,
+      "consecutive_recoveries": 0,
+      "anomaly_seconds": 0,
+      "latest_incident_link": "https://stspg.io/pdz23zjf7lbg"
     },
     {
       "service": "Gemini",
-      "time": "2026-12-10T07:57:05Z",
+      "time": "2026-12-11T01:12:44Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-10T07:57:05Z",
+      "updated_at": "2026-12-11T01:12:44Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1855,
+      "consecutive_recoveries": 1856,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-10T07:57:05Z",
+      "time": "2026-12-11T01:12:44Z",
       "overall_status": "operational",
       "components": [
         {
@@ -241,19 +247,19 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.85,
-      "updated_at": "2026-12-10T07:57:05.743371Z",
+      "updated_at": "2026-12-11T01:12:44.808498Z",
       "source_url": "https://status.x.ai/",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 14,
+      "consecutive_recoveries": 15,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-10T07:57:05Z",
+      "time": "2026-12-11T01:12:44Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -298,9 +304,9 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1855,
+      "consecutive_anomalies": 1856,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 15053822,
+      "anomaly_seconds": 15115961,
       "latest_incident_link": null
     }
   ],
