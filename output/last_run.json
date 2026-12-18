@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T06:47:40Z",
+  "generated_at": "2026-12-18T13:27:55Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-18T06:47:39Z",
+      "time": "2026-12-18T13:27:54Z",
       "overall_status": "none",
       "components": [
         {
@@ -123,33 +123,22 @@
           "updated_at": "2026-12-10T17:49:04Z"
         }
       ],
-      "active_incidents": [
-        {
-          "id": "01MA37A2APHTRAC9CNQQN6MNJP",
-          "name": "Issue creating new support requests",
-          "status": "monitoring",
-          "impact": "none",
-          "shortlink": null,
-          "started_at": "2026-12-18T00:02:26Z",
-          "updated_at": "2026-12-18T04:06:59Z",
-          "url": null
-        }
-      ],
+      "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-18T04:06:59Z",
+      "updated_at": "2026-12-10T17:49:04Z",
       "source_url": "https://status.openai.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 3,
+      "consecutive_recoveries": 4,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-18T06:47:39Z",
+      "time": "2026-12-18T13:27:54Z",
       "overall_status": "none",
       "components": [
         {
@@ -206,37 +195,37 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-18T05:59:54.505Z",
+      "updated_at": "2026-12-18T12:59:47.178Z",
       "source_url": "https://status.claude.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 16,
+      "consecutive_recoveries": 17,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Gemini",
-      "time": "2026-12-18T06:47:39Z",
+      "time": "2026-12-18T13:27:55Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-18T06:47:39Z",
+      "updated_at": "2026-12-18T13:27:55Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1872,
+      "consecutive_recoveries": 1873,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-18T06:47:39Z",
+      "time": "2026-12-18T13:27:55Z",
       "overall_status": "operational",
       "components": [
         {
@@ -247,19 +236,19 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.85,
-      "updated_at": "2026-12-18T06:47:39.857557Z",
+      "updated_at": "2026-12-18T13:27:55.224852Z",
       "source_url": "https://status.x.ai/",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 31,
+      "consecutive_recoveries": 32,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-18T06:47:40Z",
+      "time": "2026-12-18T13:27:55Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -304,9 +293,9 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1872,
+      "consecutive_anomalies": 1873,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 15740857,
+      "anomaly_seconds": 15764872,
       "latest_incident_link": null
     }
   ],
