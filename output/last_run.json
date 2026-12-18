@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T13:27:55Z",
+  "generated_at": "2026-12-18T18:17:51Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-18T13:27:54Z",
-      "overall_status": "none",
+      "time": "2026-12-18T18:17:51Z",
+      "overall_status": "minor",
       "components": [
         {
           "name": "Chat Completions",
@@ -79,7 +79,7 @@
         },
         {
           "name": "Conversations",
-          "status": "operational",
+          "status": "degraded_performance",
           "updated_at": "2026-12-10T17:49:04Z"
         },
         {
@@ -123,28 +123,39 @@
           "updated_at": "2026-12-10T17:49:04Z"
         }
       ],
-      "active_incidents": [],
-      "raw_score": 100,
+      "active_incidents": [
+        {
+          "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+          "name": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+          "status": "investigating",
+          "impact": "minor",
+          "shortlink": null,
+          "started_at": "2026-12-18T16:21:52Z",
+          "updated_at": "2026-12-18T16:21:52Z",
+          "url": null
+        }
+      ],
+      "raw_score": 70,
       "confidence": 0.98,
-      "updated_at": "2026-12-10T17:49:04Z",
+      "updated_at": "2026-12-18T16:21:52Z",
       "source_url": "https://status.openai.com",
-      "level": "ok",
+      "level": "warn",
       "error": null,
-      "first_anomaly_at": null,
-      "consecutive_anomalies": 0,
-      "consecutive_recoveries": 4,
-      "anomaly_seconds": null,
+      "first_anomaly_at": "2026-12-18T18:17:51Z",
+      "consecutive_anomalies": 1,
+      "consecutive_recoveries": 0,
+      "anomaly_seconds": 0,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-18T13:27:54Z",
+      "time": "2026-12-18T18:17:51Z",
       "overall_status": "none",
       "components": [
         {
           "name": "claude.ai",
           "status": "operational",
-          "updated_at": "2026-12-11T01:17:31.675Z"
+          "updated_at": "2026-12-18T15:32:27.451Z"
         },
         {
           "name": "Claude Platform on AWS",
@@ -164,7 +175,7 @@
         {
           "name": "Claude API (api.anthropic.com)",
           "status": "operational",
-          "updated_at": "2026-12-11T01:17:31.703Z"
+          "updated_at": "2026-12-18T15:32:27.478Z"
         },
         {
           "name": "Claude Models on Google Cloud (Anthropic managed)",
@@ -174,12 +185,12 @@
         {
           "name": "Claude Code",
           "status": "operational",
-          "updated_at": "2026-12-11T01:17:31.727Z"
+          "updated_at": "2026-12-18T15:32:27.507Z"
         },
         {
           "name": "Claude Cowork",
           "status": "operational",
-          "updated_at": "2026-12-11T01:17:31.753Z"
+          "updated_at": "2026-12-18T15:32:27.533Z"
         },
         {
           "name": "Claude for Government",
@@ -195,37 +206,37 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-18T12:59:47.178Z",
+      "updated_at": "2026-12-18T17:10:17.088Z",
       "source_url": "https://status.claude.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 17,
+      "consecutive_recoveries": 18,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Gemini",
-      "time": "2026-12-18T13:27:55Z",
+      "time": "2026-12-18T18:17:51Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-18T13:27:55Z",
+      "updated_at": "2026-12-18T18:17:51Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1873,
+      "consecutive_recoveries": 1874,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-18T13:27:55Z",
+      "time": "2026-12-18T18:17:51Z",
       "overall_status": "operational",
       "components": [
         {
@@ -236,19 +247,19 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.85,
-      "updated_at": "2026-12-18T13:27:55.224852Z",
+      "updated_at": "2026-12-18T18:17:51.546772Z",
       "source_url": "https://status.x.ai/",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 32,
+      "consecutive_recoveries": 33,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-18T13:27:55Z",
+      "time": "2026-12-18T18:17:51Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -293,9 +304,9 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1873,
+      "consecutive_anomalies": 1874,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 15764872,
+      "anomaly_seconds": 15782268,
       "latest_incident_link": null
     }
   ],
