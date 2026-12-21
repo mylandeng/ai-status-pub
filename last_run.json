@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T15:27:35Z",
+  "generated_at": "2026-12-21T22:42:48Z",
   "services": [
     {
       "service": "OpenAI",
-      "time": "2026-12-21T15:27:34Z",
+      "time": "2026-12-21T22:42:48Z",
       "overall_status": "none",
       "components": [
         {
@@ -121,6 +121,66 @@
           "name": "Deep Research",
           "status": "operational",
           "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Agent",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Dots",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Space",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Sites",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Plugins",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Codex on Web",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Codex API",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "CLI",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "VS Code extension",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "FedRAMP",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Ads Manager",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
+        },
+        {
+          "name": "Ads API",
+          "status": "operational",
+          "updated_at": "2026-12-10T17:49:04Z"
         }
       ],
       "active_incidents": [],
@@ -132,19 +192,19 @@
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 7,
+      "consecutive_recoveries": 8,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Claude",
-      "time": "2026-12-21T15:27:34Z",
-      "overall_status": "minor",
+      "time": "2026-12-21T22:42:48Z",
+      "overall_status": "none",
       "components": [
         {
           "name": "claude.ai",
-          "status": "degraded_performance",
-          "updated_at": "2026-12-19T17:55:43.072Z"
+          "status": "operational",
+          "updated_at": "2026-12-21T16:26:18.924Z"
         },
         {
           "name": "Claude Platform on AWS",
@@ -192,51 +252,40 @@
           "updated_at": "2026-11-09T18:33:14.270Z"
         }
       ],
-      "active_incidents": [
-        {
-          "id": "km1ylh66ddcx",
-          "name": "Some users unable to sign in with Apple on the Claude iOS app",
-          "status": "investigating",
-          "impact": "minor",
-          "shortlink": "https://stspg.io/l42xrw8rf59h",
-          "started_at": "2026-12-19T17:55:43.013Z",
-          "updated_at": "2026-12-20T04:11:30.598Z",
-          "url": "https://stspg.io/l42xrw8rf59h"
-        }
-      ],
-      "raw_score": 70,
+      "active_incidents": [],
+      "raw_score": 100,
       "confidence": 0.98,
-      "updated_at": "2026-12-21T13:39:34.604Z",
+      "updated_at": "2026-12-21T22:29:29.039Z",
       "source_url": "https://status.claude.com",
-      "level": "warn",
+      "level": "ok",
       "error": null,
       "first_anomaly_at": "2026-12-19T20:20:44Z",
-      "consecutive_anomalies": 10,
-      "consecutive_recoveries": 0,
-      "anomaly_seconds": 155210,
-      "latest_incident_link": "https://stspg.io/l42xrw8rf59h"
+      "consecutive_anomalies": 0,
+      "consecutive_recoveries": 1,
+      "anomaly_seconds": null,
+      "latest_incident_link": null
     },
     {
       "service": "Gemini",
-      "time": "2026-12-21T15:27:35Z",
+      "time": "2026-12-21T22:42:48Z",
       "overall_status": "operational",
       "components": [],
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.95,
-      "updated_at": "2026-12-21T15:27:35Z",
+      "updated_at": "2026-12-21T22:42:48Z",
       "source_url": "https://status.cloud.google.com",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 1889,
+      "consecutive_recoveries": 1890,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "Grok",
-      "time": "2026-12-21T15:27:35Z",
+      "time": "2026-12-21T22:42:48Z",
       "overall_status": "operational",
       "components": [
         {
@@ -247,19 +296,19 @@
       "active_incidents": [],
       "raw_score": 100,
       "confidence": 0.85,
-      "updated_at": "2026-12-21T15:27:35.208634Z",
+      "updated_at": "2026-12-21T22:42:48.544165Z",
       "source_url": "https://status.x.ai/",
       "level": "ok",
       "error": null,
       "first_anomaly_at": null,
       "consecutive_anomalies": 0,
-      "consecutive_recoveries": 48,
+      "consecutive_recoveries": 49,
       "anomaly_seconds": null,
       "latest_incident_link": null
     },
     {
       "service": "AWS",
-      "time": "2026-12-21T15:27:35Z",
+      "time": "2026-12-21T22:42:48Z",
       "overall_status": "major_outage",
       "components": [
         {
@@ -304,9 +353,9 @@
       "level": "critical",
       "error": null,
       "first_anomaly_at": "2026-06-19T02:20:03Z",
-      "consecutive_anomalies": 1889,
+      "consecutive_anomalies": 1890,
       "consecutive_recoveries": 0,
-      "anomaly_seconds": 16031252,
+      "anomaly_seconds": 16057365,
       "latest_incident_link": null
     }
   ],
